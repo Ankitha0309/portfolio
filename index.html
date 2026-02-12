@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ankitha | Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Inter',sans-serif;background:#07090d;color:white}
+.grid-bg{background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:40px 40px}
+.glow{box-shadow:0 0 20px rgba(0,255,200,.25)}
+.card{background:rgba(255,255,255,.04);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08)}
+.nav{background:rgba(255,255,255,.06);backdrop-filter:blur(12px)}
+html{scroll-behavior:smooth}
+section{position:relative;scroll-margin-top:160px}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 25px rgba(0,255,200,.35);transition:.3s}
+a{transition:.25s}
+a:hover{color:#22fff0}
+.nav-link.active{color:#22fff0;border-bottom:2px solid #22fff0;padding-bottom:4px}
+button:hover{box-shadow:0 0 20px rgba(0,255,200,.45);transform:translateY(-2px)}
+.neon-text{background:linear-gradient(90deg,#22fff0,#00b3ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:#05070a}
+::-webkit-scrollbar-thumb{background:#0ff;border-radius:10px}
+body::after{content:"";position:fixed;inset:0;background-image:radial-gradient(rgba(0,255,200,.15) 1px,transparent 1px);background-size:120px 120px;pointer-events:none;animation:move 60s linear infinite;z-index:0}
+header{z-index:9999;position:fixed}
+@keyframes move{from{transform:translateY(0)}to{transform:translateY(-200px)}}
+</style>
+</head>
+<body class="grid-bg">
+
+<header class="fixed top-6 left-1/2 -translate-x-1/2 nav px-8 py-3 rounded-full flex gap-8 items-center z-50">
+<a href="#home" class="font-bold tracking-widest cursor-pointer">ANKITHA</a>
+<nav class="hidden md:flex gap-6 text-sm">
+<a href="#home" class="nav-link">Home</a>
+<a href="#about" class="nav-link">About</a>
+<a href="#skills" class="nav-link">Skills</a>
+<a href="#projects" class="nav-link">Works</a>
+<a href="#certificates" class="nav-link">Certificates</a>
+
+
+</nav>
+<a href="#contact" class="bg-white text-black px-5 py-2 rounded-full text-sm">Let's Talk</a>
+</header>
+
+<section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+<h1 class="text-5xl md:text-7xl font-bold leading-tight">Turning Ideas Into<br><span class="text-cyan-400">Scalable Products</span></h1>
+<p class="mt-6 text-gray-400 max-w-xl">Entry‑level Software Engineer focused on Java, Python and SQL. I build practical web applications and data dashboards with clean UI and reliable backend systems.</p>
+<div class="mt-8 flex gap-4 flex-wrap justify-center">
+<a href="#projects" class="bg-white text-black px-6 py-3 rounded-full">View Projects</a>
+<a href="#contact" class="border border-cyan-400 text-cyan-400 px-6 py-3 rounded-full glow">Contact Me</a>
+<a href="https://github.com/Ankitha0309" target="_blank" class="px-6 py-3 rounded-full border border-gray-600 hover:border-cyan-400">GitHub</a>
+<a href="https://www.linkedin.com/in/ankitha2004/" target="_blank" class="px-6 py-3 rounded-full border border-gray-600 hover:border-cyan-400">LinkedIn</a>
+</div>
+</section>
+
+<section id="about" class="py-28 px-6 max-w-6xl mx-auto">
+<h2 class="text-3xl font-bold mb-12 text-center">About Me</h2>
+<div class="grid md:grid-cols-2 gap-12 items-center">
+
+  <!-- Profile Image -->
+  <div class="flex justify-center">
+    <div class="rounded-2xl overflow-hidden border border-white/10 glow">
+      <img src="profile/profile.jpeg" alt="Ankitha" class="w-80 h-96 object-cover">
+    </div>
+  </div>
+
+  <!-- About Card -->
+  <div class="card p-8 rounded-2xl">
+    <h3 class="text-xl font-semibold mb-4">Hello 👋</h3>
+    <p class="text-gray-300 leading-relaxed mb-4">
+      I am Ankitha, a Computer Science engineering student passionate about building real‑world software solutions. I enjoy backend development, database handling and turning requirements into working applications.
+    </p>
+    <p class="text-gray-400 leading-relaxed mb-4">
+      I have built role‑based web systems, dashboards and IoT monitoring applications. I focus on writing clean logic, debugging effectively and improving existing systems rather than only creating new ones.
+    </p>
+    <p class="text-gray-400 leading-relaxed">
+      My goal is to become a strong software engineer who builds scalable, user‑friendly and practical applications that solve meaningful problems.
+    </p>
+
+    <div class="mt-6">
+      <a href="resume/Ankitha_M_Resume.pdf" target="_blank" class="inline-block border border-cyan-400 text-cyan-400 px-6 py-3 rounded-full glow">View Resume</a>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<section id="skills" class="py-40 px-6 mt-10">
+<h2 class="text-3xl font-bold text-center mb-12">Skills & Tools</h2>
+<div class="grid md:grid-cols-4 gap-6 max-w-6xl mx-auto">
+<div class="card p-6 rounded-xl">Java</div>
+<div class="card p-6 rounded-xl">Python</div>
+<div class="card p-6 rounded-xl">SQL</div>
+<div class="card p-6 rounded-xl">MySQL</div>
+<div class="card p-6 rounded-xl">MongoDB</div>
+<div class="card p-6 rounded-xl">HTML/CSS</div>
+<div class="card p-6 rounded-xl">GitHub</div>
+<div class="card p-6 rounded-xl">Linux</div>
+</div>
+</section>
+
+<section id="projects" class="py-28 px-6 max-w-6xl mx-auto">
+<h2 class="text-3xl font-bold text-center mb-12">Projects</h2>
+
+
+<div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+<!-- Student Feedback -->
+<div class="card p-6 rounded-xl">
+<img src="images/feedback.png" class="rounded-lg mb-4 border border-white/10">
+<h3 class="font-semibold text-lg">Student Feedback Analysis Platform</h3>
+<p class="text-gray-400 text-sm mt-2 leading-relaxed">
+Developed a full-stack web application that collects student feedback and automatically generates analytical reports for faculty with role-based authentication and dynamic reporting.
+</p>
+<div class="mt-4 text-sm text-cyan-400">PHP • MySQL • Authentication • Reporting • CRUD</div>
+<div class="mt-5 flex gap-3 flex-wrap">
+
+<a href="https://github.com/Ankitha0309/Student_feedback_Systems" target="_blank" class="px-4 py-2 rounded-full border border-gray-500 hover:border-white transition">Source Code</a>
+</div>
+</div>
+
+
+<!-- Rural Complaint -->
+<div class="card p-6 rounded-xl">
+<img src="images/Screenshot 2026-02-12 204707.png" class="rounded-lg mb-4 border border-white/10">
+<h3 class="font-semibold text-lg">Rural Development Complaints System</h3>
+<p class="text-gray-400 text-sm mt-2 leading-relaxed">
+Complaint management portal allowing citizens to submit issues and track resolution status with an admin dashboard for prioritization and updates.
+</p>
+<div class="mt-4 text-sm text-cyan-400">PHP • MySQL • Dashboard • Tracking</div>
+<div class="mt-5 flex gap-3 flex-wrap">
+<a href="https://github.com/Ankitha0309/Ruraldevelopmentcomplaints" target="_blank" class="px-4 py-2 rounded-full border border-gray-500 hover:border-white transition">Source Code</a>
+</div>
+</div>
+
+
+<!-- IoT -->
+<div class="card p-6 rounded-xl">
+<img src="images/iot.jpg" class="rounded-lg mb-4 border border-white/10">
+<h3 class="font-semibold text-lg">IoT Greenhouse Monitoring</h3>
+<p class="text-gray-400 text-sm mt-2 leading-relaxed">
+ESP32 based monitoring system that tracks temperature and humidity in real time and triggers alerts when threshold values are exceeded.
+</p>
+<div class="mt-4 text-sm text-cyan-400">ESP32 • Sensors • IoT • Alerts</div>
+</div>
+
+
+<!-- Shopify Dashboard -->
+<div class="card p-6 rounded-xl">
+<img src="images/shopify-dashboard.png" class="rounded-lg mb-4 border border-white/10">
+<h3 class="font-semibold text-lg">Shopify Sales & Customer Funnel Dashboard</h3>
+<p class="text-gray-400 text-sm mt-2 leading-relaxed">
+Interactive Power BI dashboard analyzing sales trends, retention, payments and regional performance using KPIs and funnel insights.
+</p>
+<div class="mt-4 text-sm text-cyan-400">Power BI •Data Cleaning • Data Visualization</div>
+</div>
+
+
+</div>
+<section id="certificates" class="py-28 px-6 max-w-6xl mx-auto">
+<h2 class="text-3xl font-bold text-center mb-12">Certificates</h2>
+<div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+<div class="card p-6 rounded-xl">
+<h3 class="font-semibold text-lg">Web Development Fundamentals</h3>
+<a href="certificates/IBMWEB.pdf" target="_blank" class="text-cyan-400 hover:underline">View Certificate</a>
+<p class="text-gray-400 text-sm mt-2">IBM SkillsBuild</p>
+<div class="mt-3 text-sm text-cyan-400">HTML • CSS • Basics</div>
+</div>
+
+
+<div class="card p-6 rounded-xl">
+<h3 class="font-semibold text-lg">Python Programming</h3>
+<a href="certificates/UC.pdf" target="_blank" class="text-cyan-400 hover:underline">View Certificate</a>
+<p class="text-gray-400 text-sm mt-2">Udemy</p>
+<div class="mt-3 text-sm text-cyan-400">Python • Logic • Problem Solving</div>
+</div>
+
+
+<div class="card p-6 rounded-xl">
+<h3 class="font-semibold text-lg">Deloitte Data Analytics Simulation</h3>
+<a href="certificates/deloitcompletion_certificate.pdf" target="_blank" class="text-cyan-400 hover:underline">View Certificate</a>
+<p class="text-gray-400 text-sm mt-2">Forage</p>
+<div class="mt-3 text-sm text-cyan-400">Data Analysis • Business Insights</div>
+</div>
+
+
+<div class="card p-6 rounded-xl">
+<h3 class="font-semibold text-lg">AI Agent Hackathon</h3>
+<a href="certificates/unstop.pdf" target="_blank" class="text-cyan-400 hover:underline">View Certificate</a>
+<p class="text-gray-400 text-sm mt-2">IIM Nagpur</p>
+<div class="mt-3 text-sm text-cyan-400">AI • Innovation • Team Work</div>
+</div>
+
+
+</div>
+</section>
+
+
+<section id="contact" class="py-28 px-6 text-center max-w-4xl mx-auto">
+<h2 class="text-3xl font-bold mb-6">Let’s Work Together</h2>
+
+<p class="text-gray-400 mb-10">
+I’m actively looking for entry-level Software Developer opportunities and internships.
+If my work matches your requirements, feel free to reach out — I usually reply within a day.
+</p>
+
+<!-- Quick Contact Buttons -->
+<div class="flex flex-wrap justify-center gap-4 mb-12">
+
+<a href="mailto:ankithaankitha65825@gmail.com"
+class="px-6 py-3 rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black transition">
+Email Me
+</a>
+
+<a href="https://www.linkedin.com/in/ankitha2004/" target="_blank"
+class="px-6 py-3 rounded-full border border-gray-500 hover:border-white transition">
+LinkedIn
+</a>
+
+<a href="resume/Ankitha_M_Resume.pdf" target="_blank"
+class="px-6 py-3 rounded-full bg-cyan-400 text-black hover:opacity-90 transition">
+View Resume
+</a>
+
+</div>
+
+<!-- Optional message form (visual only) -->
+<div class="card p-8 rounded-2xl">
+<p class="text-gray-400 mb-6">
+Or send a quick message (opens your mail app)
+</p>
+
+<form action="mailto:ankithaankitha65825@gmail.com" method="post" enctype="text/plain"
+class="grid gap-4">
+
+<input name="name" class="card p-4 rounded-lg" placeholder="Your Name" required>
+
+<input name="email" type="email" class="card p-4 rounded-lg" placeholder="Your Email" required>
+
+<textarea name="message" rows="4" class="card p-4 rounded-lg" placeholder="Your Message" required></textarea>
+
+<button class="bg-cyan-400 text-black py-3 rounded-lg hover:opacity-90 transition">
+Send Message
+</button>
+
+</form>
+</div>
+</section>
+
+
+<footer class="py-10 text-center text-gray-500 text-sm">© 2026 Ankitha Portfolio</footer>
+
+<script>
+// Smooth scroll with fixed navbar offset
+const navbarHeight = 140;
+document.querySelectorAll('header a[href^="#"]').forEach(link=>{
+  link.addEventListener('click',function(e){
+    const target=document.querySelector(this.getAttribute('href'));
+    if(!target) return;
+    e.preventDefault();
+    const y=target.getBoundingClientRect().top+window.pageYOffset-navbarHeight;
+    window.scrollTo({top:y,behavior:'smooth'});
+  });
+});
+
+// Accurate section highlight (IntersectionObserver)
+const navLinks=document.querySelectorAll('.nav-link');
+const sections=document.querySelectorAll('section');
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      navLinks.forEach(link=>link.classList.remove('active'));
+      const active=document.querySelector('.nav-link[href="#'+entry.target.id+'"]');
+      if(active) active.classList.add('active');
+    }
+  });
+},{
+  root:null,
+  rootMargin:'-40% 0px -55% 0px',
+  threshold:0
+});
+
+sections.forEach(section=>observer.observe(section));
+</script>
+</body>
+</html>
